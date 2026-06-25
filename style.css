@@ -1,0 +1,156 @@
+/*Configurações de espaçamento da página*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*Fundo da página*/
+body {
+    background: linear-gradient(to top, rgb(137, 0, 0), black);
+    background-repeat: no-repeat;
+}
+
+/*Título Principal*/
+h1 {
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 60px;
+    text-align: center;
+    color: rgb(255, 0, 0);
+    text-shadow: 4px 4px 4px rgb(157, 0, 0);
+    margin-top: 30px;
+
+}
+
+/*Subtítulo*/
+h2 {
+    font-family:'Courier New', Courier, monospace;
+    font-size: 40px;
+    text-align: center;
+    color: rgb(255, 255, 255);
+    text-shadow: 2px 2px 2px rgb(255, 0, 0);
+    font-weight: 900;
+    font-style: italic;
+    letter-spacing: 4px;
+}
+
+/*Parágrafo1*/
+.paragrafo1 {
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    font-size: 20px;
+    color: rgb(255, 255, 255);
+    font-weight:400;
+    text-transform:uppercase;
+    margin-top: 20px;
+    margin: 35px;
+}
+
+/*Parágarfo2*/
+.paragrafo2 {
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align:end;
+    font-size: 25px;
+    color: rgb(255, 255, 255);
+    font-weight:300;
+    word-spacing: 10px;
+    margin-top: 20px;
+    margin: 35px;
+}
+
+/*Parágrafo3*/
+.paragrafo3 {
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-align:justify;
+    font-size: 30px;
+    color: rgb(255, 255, 255);
+    font-weight:700;
+    margin-top: 20px;
+    margin: 35px;
+}
+
+/*Parágrafo4*/
+.paragrafo4 {
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    text-align:left;
+    font-size: 35px;
+    color: rgb(255, 255, 255);
+    font-weight:500;
+    text-shadow: 3px 3px 3px rgb(255, 0, 0);
+    margin-top: 20px;
+    margin: 35px;
+}
+
+/*Frase de Destaque*/
+.frasedestaque {
+    font-family:"Gelasio", serif;
+    text-align: center;
+    font-size: 20px;
+    color: rgb(255, 128, 0);
+    text-decoration:underline;
+    letter-spacing: 3px;
+    text-shadow: 2px 2px 2px rgb(116, 65, 0);
+    margin-bottom: 35px;
+}
+
+/*Botões*/
+.botoes {
+    text-align: center;
+    margin: 40px 0;
+}
+
+.botoes button {
+    padding: 12px 25px;
+    margin: 10px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/*Primeiro botão*/
+.botao1 {
+    background-color: #d62828;
+    color: white;
+}
+
+.botao1:hover {
+     background-color: #ff6b35;
+     transition:0,5s;
+}
+
+/*Segundo botão*/
+.botao2 {
+    background-color: #1d3557;
+    color: white;
+}
+
+.botao2:hover {
+    transform: scale(1.1);
+    box-shadow: 8px 15px rgba(0, 0, 0, 0.3);
+    transition:1s;
+}
+
+/*Imagem da página*/
+.imagem1 {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+/*Configurações da imagem*/
+img{
+    width: 800px;
+    border-radius: 20px;
+}
+
+img:hover{
+   transform: scale(1.1);
+   transition: .3s;
+   box-shadow: 8px 15px rgba(0, 0, 0, 0.3);
+}
+
+body {
+    margin-bottom: 50px;
+}
